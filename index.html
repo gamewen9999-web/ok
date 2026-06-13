@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rally Racing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="screen">
+  <canvas id="gameCanvas"></canvas>
+  <div id="hud">
+    <div id="speed-display">0 km/h</div>
+    <div id="gear-display">N</div>
+    <div id="timer-display">0:00.000</div>
+    <div id="lap-display">Stage 1</div>
+  </div>
+  <div id="codriver" class="hidden">
+    <span id="codriver-note"></span>
+  </div>
+  <div id="menu">
+    <h1>RALLY</h1>
+    <p class="subtitle">Special Stage</p>
+    <div id="stage-select">
+      <button class="stage-btn active" data-stage="0">Monte Carlo</button>
+      <button class="stage-btn" data-stage="1">Finland</button>
+      <button class="stage-btn" data-stage="2">Wales</button>
+    </div>
+    <div id="car-select">
+      <button class="car-btn active" data-car="0">WRC Car</button>
+      <button class="car-btn" data-car="1">Classic Evo</button>
+      <button class="car-btn" data-car="2">Group B</button>
+    </div>
+    <button id="startBtn">START STAGE</button>
+    <div id="best-times"></div>
+  </div>
+  <div id="results" class="hidden">
+    <h2>STAGE COMPLETE</h2>
+    <div id="result-time"></div>
+    <div id="result-best"></div>
+    <div id="result-penalty"></div>
+    <button id="retryBtn">RETRY</button>
+    <button id="menuBtn">MENU</button>
+  </div>
+  <div id="countdown" class="hidden">
+    <span id="countdown-num"></span>
+  </div>
+</div>
+<script src="js/track.js"></script>
+<script src="js/car.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
